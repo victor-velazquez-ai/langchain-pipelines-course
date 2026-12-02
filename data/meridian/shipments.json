@@ -1,0 +1,46 @@
+[
+  {
+    "shipment_id": "MEX-1842",
+    "customer": "Northstar Bikes",
+    "origin": "Monterrey, MX",
+    "destination": "Austin, US",
+    "status": "delayed",
+    "eta": "2026-12-02T18:00:00-06:00",
+    "delay_hours": 31,
+    "service_level": "premium",
+    "last_event": "Inspección aduanal secundaria"
+  },
+  {
+    "shipment_id": "MEX-2017",
+    "customer": "Cedar & Stone Retail",
+    "origin": "Guadalajara, MX",
+    "destination": "Phoenix, US",
+    "status": "damaged",
+    "eta": "2026-12-01T14:30:00-07:00",
+    "delay_hours": 0,
+    "service_level": "standard",
+    "last_event": "Daño exterior reportado en centro de distribución"
+  },
+  {
+    "shipment_id": "MEX-2231",
+    "customer": "Blue Mesa Foods",
+    "origin": "Mérida, MX",
+    "destination": "Miami, US",
+    "status": "in_transit",
+    "eta": "2026-12-03T09:00:00-05:00",
+    "delay_hours": 0,
+    "service_level": "premium",
+    "last_event": "Transferido a transporte terrestre"
+  },
+  {
+    "shipment_id": "MEX-2390",
+    "customer": "Orchard Labs",
+    "origin": "Querétaro, MX",
+    "destination": "Denver, US",
+    "status": "delivered",
+    "eta": "2026-11-29T11:10:00-07:00",
+    "delay_hours": 0,
+    "service_level": "standard",
+    "last_event": "Entregado con firma"
+  }
+]

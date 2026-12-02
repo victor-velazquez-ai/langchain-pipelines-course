@@ -1,0 +1,11 @@
+{
+  "invoice_id": "INV-1003",
+  "shipment_id": "MEX-2231",
+  "customer": "Blue Mesa Foods",
+  "currency": "USD",
+  "subtotal": 2150.00,
+  "tax": 172.00,
+  "total": 2322.00,
+  "status": "paid",
+  "issued_on": "2026-11-18"
+}

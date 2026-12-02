@@ -1,0 +1,11 @@
+{
+  "invoice_id": "INV-1001",
+  "shipment_id": "MEX-1842",
+  "customer": "Northstar Bikes",
+  "currency": "USD",
+  "subtotal": 1240.00,
+  "tax": 99.20,
+  "total": 1339.20,
+  "status": "open",
+  "issued_on": "2026-11-20"
+}

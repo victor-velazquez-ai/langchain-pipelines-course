@@ -1,0 +1,11 @@
+{
+  "invoice_id": "INV-1004",
+  "shipment_id": "MEX-2390",
+  "customer": "Orchard Labs",
+  "currency": "USD",
+  "subtotal": 460.00,
+  "tax": 36.80,
+  "total": 496.80,
+  "status": "paid",
+  "issued_on": "2026-11-17"
+}

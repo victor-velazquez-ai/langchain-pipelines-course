@@ -1,0 +1,11 @@
+{
+  "invoice_id": "INV-1002",
+  "shipment_id": "MEX-2017",
+  "customer": "Cedar & Stone Retail",
+  "currency": "USD",
+  "subtotal": 780.00,
+  "tax": 62.40,
+  "total": 842.40,
+  "status": "disputed",
+  "issued_on": "2026-11-22"
+}

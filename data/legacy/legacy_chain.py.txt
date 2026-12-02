@@ -1,0 +1,4 @@
+from langchain.chains import LLMChain
+from langchain.schema import HumanMessage
+
+respuesta = cadena.run("estado de MEX-1842")

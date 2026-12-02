@@ -1,0 +1,12 @@
+{
+  "invoice_id": "INV-1005",
+  "shipment_id": "MEX-2455",
+  "customer": "Juniper Works",
+  "currency": "USD",
+  "subtotal": 910.00,
+  "tax": null,
+  "total": null,
+  "status": "draft",
+  "issued_on": "2026-11-28",
+  "note": "Documento ficticio incompleto: el impuesto y el total todavía no fueron calculados."
+}
